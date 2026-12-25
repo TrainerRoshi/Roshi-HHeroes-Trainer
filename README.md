@@ -34,20 +34,20 @@ Write your e-mail and password in LOGIN, at the top of the script, and Roshi log
 
 2.0 - 2026.12.24
 
-- The whole engine was rewritten. Your settings, the menu and all the features are kept.
-- Slow pages: Roshi waits for the game, does one thing at a time, and checks that it worked before doing the next one.
-- No more freezing: new or renamed buttons are recognised or tried safely. A feature that fails takes a break and tries again later, while the others go on.
-- Refuses every button that costs kobans or Nutaku gold
-- Daily Goals: a check box to the left of each goal. Checked = Roshi does that goal every day, even if the feature is off in the menu.
-- Labyrinth: plays all of it (squad, team, relics, fights) and sweeps the floors when the game offers it. Remembers the team you validate. The difficulty is your choice, in the menu.
-- Labyrinth Shop: buys the girls that this purchase brings to 100/100, if you have the coins
-- Seasons: two new buttons, "only for girls" and "only for clothes"
-- Troll Fighter: the list comes from the game itself, so new trolls show up without a new version
-- Quests, Missions, Places of Power, Pantheon, Leagues, Champions and Club Champion no longer get stuck
-- Hentai Pornstar Harem: supported. The menu only shows what the game you're playing has.
-- Nutaku and Manga RPG: better support
-- Automatic login (optional): fill in LOGIN at the top of the script and Roshi logs in by itself when the game shows the login screen. Not for Nutaku. See above.
-- Menu: pause / play button, a line that says what Roshi is doing, and a 📋 button that copies a report. Please add that report to your issue when something doesn't work.
+     - The whole engine was rewritten. Your settings, the menu and all the features are kept.
+     - Slow pages: Roshi waits for the game, does one thing at a time, and checks that it worked before doing the next one.
+     - No more freezing: new or renamed buttons are recognised or tried safely. A feature that fails takes a break and tries again later, while the others go on.
+     - Refuses every button that costs kobans or Nutaku gold
+     - Daily Goals: a check box to the left of each goal. Checked = Roshi does that goal every day, even if the feature is off in the menu.
+     - Labyrinth: plays all of it (squad, team, relics, fights) and sweeps the floors when the game offers it. Remembers the team you validate. The difficulty is your choice, in the menu.
+     - Labyrinth Shop: buys the girls that this purchase brings to 100/100, if you have the coins
+     - Seasons: two new buttons, "only for girls" and "only for clothes"
+     - Troll Fighter: the list comes from the game itself, so new trolls show up without a new version
+     - Quests, Missions, Places of Power, Pantheon, Leagues, Champions and Club Champion no longer get stuck
+     - Hentai Pornstar Harem: supported. The menu only shows what the game you're playing has.
+     - Nutaku and Manga RPG: better support
+     - Automatic login (optional): fill in LOGIN at the top of the script and Roshi logs in by itself when the game shows the login screen. Not for Nutaku. See above.
+     - Menu: pause / play button, a line that says what Roshi is doing, and a 📋 button that copies a report. Please add that report to your issue when something doesn't work.
 
 1.87 - 2026.08.01
 
