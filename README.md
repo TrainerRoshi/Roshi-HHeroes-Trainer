@@ -32,6 +32,22 @@ Write your e-mail and password in LOGIN, at the top of the script, and Roshi log
 
 **Changelog:**
 
+2.1 - 2026.12.28
+
+     - The big event at the end of each month (Spicy Desert Planet ...): a check box at the top of the event's page. Checked = Roshi plays the event, this month and the next ones.
+       He does the steps one after the other, also with features that are off in the menu, and claims the rewards. Features whose energy or tickets a later step needs wait until then.
+       In the market he sells common, rare and epic gear for it (never legendary or mythic gear, or gear that is better than yours), and buys gear when a step wants money spent or more gear sold.
+     - Blessings builds the best team for the Leagues, each time the blessings change, and looks again once a day.
+       Every girl counts with the level, stars and skills you could give her now, together with the traits she shares with the others. The teams are compared in fights against your real opponents of this week.
+       Then Roshi raises the girls who need it, trains their skills, saves the team, takes the gear off all your girls and gives the best pieces to the team, first those with a resonance bonus.
+       In the 1st position there's always a mythic or legendary girl, if the team has one, with all the points in her 5th skill. The other girls don't need theirs.
+       ⚠ It's paid with your books, gifts, gems, skill points and money, never with kobans. No skill points left? They are taken back from girls who are not in the team. If you don't want that, switch Blessings off.
+       Hentai Pornstar Harem: the Leagues have other rules there, so Blessings works as before.
+     - Daily Goals: "Spend money" and "Sell items" can be checked too, with the same rules for the market as in the event
+     - Home page: the girl's head is at the top of the page, in front of the bar, and you can click on her as often as you like to see another one
+       Hentai Pornstar Harem: the banner of the events is smaller and in the corner, so you see her from head to toe
+     - SORT and DRAFT (champions) no longer stop working after a few clicks
+
 2.0 - 2026.12.24
 
      - The whole engine was rewritten. Your settings, the menu and all the features are kept.
